@@ -1,4 +1,4 @@
-/*#include<stdio.h>
+#include<stdio.h>
 
 float sum_of_digits(int a, float b[]){
     if(a==0){
@@ -7,7 +7,7 @@ float sum_of_digits(int a, float b[]){
         return b[a-1] + sum_of_digits(a-1,b);
     }
 
-}*/
+}
 
 int main(){
     int num;
